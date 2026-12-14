@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio No. 1 | Premium Auto Detailing</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <a href="#home" class="logo">P<span>01</span></a>
+
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact" class="nav-button">Request a Quote</a>
+    </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="eyebrow">MIAMI, FLORIDA • PREMIUM AUTO CARE</p>
+        <h1>Luxury in<br><span>Every Detail.</span></h1>
+        <p>Elevate your vehicle's appearance with premium automotive detailing.</p>
+        <a href="#contact" class="button">Request a Quote</a>
+        <a href="#services" class="outline-button">Explore Services</a>
+    </div>
+</section>
+
+<section id="services">
+    <p class="eyebrow">THE ART OF AUTO CARE</p>
+    <h2>Premium <span>Detailing</span></h2>
+
+    <div class="service-grid">
+        <article class="service-card">
+            <h3>01</h3>
+            <h4>Exterior Care</h4>
+            <p>Attention to your vehicle's exterior appearance.</p>
+        </article>
+
+        <article class="service-card">
+            <h3>02</h3>
+            <h4>Interior Care</h4>
+            <p>A refreshed and refined cabin experience.</p>
+        </article>
+
+        <article class="service-card">
+            <h3>03</h3>
+            <h4>Premium Detail</h4>
+            <p>Request information about a complete detailing package.</p>
+        </article>
+    </div>
+    <p>Contact the business to confirm available services.</p>
+</section>
+
+<section id="about">
+    <p class="eyebrow">OUR PHILOSOPHY</p>
+    <h2>Beyond the <span>Ordinary.</span></h2>
+    <p>Premium automotive detailing in Miami, Florida. A focus on presentation, refinement and attention to detail.</p>
+    <a href="#contact" class="button">Get in Touch</a>
+</section>
+
+<section id="reviews">
+    <p class="eyebrow">CLIENT EXPERIENCES</p>
+    <h2>Customer <span>Reviews</span></h2>
+
+    <div class="service-grid">
+        <article class="service-card">
+            <p>Verified customer review coming soon.</p>
+        </article>
+        <article class="service-card">
+            <p>Verified customer review coming soon.</p>
+        </article>
+        <article class="service-card">
+            <p>Verified customer review coming soon.</p>
+        </article>
+    </div>
+</section>
+
+<section id="contact">
+    <p class="eyebrow">EXPERIENCE THE DIFFERENCE</p>
+    <h2>Request a <span>Quote.</span></h2>
+    <p>Tell us about your vehicle and detailing needs.</p>
+
+    <form name="quote-request" method="POST"
+          data-netlify="true" action="/thank-you.html">
+
+        <input type="hidden" name="form-name" value="quote-request">
+
+        <label for="name">Full Name</label>
+        <input id="name" name="name" placeholder="Your name" required>
+
+        <label for="email">Email Address</label>
+        <input id="email" type="email" name="email" placeholder="Your email" required>
+
+        <label for="vehicle">Vehicle</label>
+        <input id="vehicle" name="vehicle" placeholder="Year, make and model" required>
+
+        <label for="message">Detailing Needs</label>
+        <textarea id="message" name="message" placeholder="Tell us what you need" required></textarea>
+
+        <button type="submit" class="button">Request My Quote</button>
+    </form>
+    <p>Portfolio demonstration — not an active booking service.</p>
+</section>
+</main>
+
+<footer>
+    <h2>P<span>01</span></h2>
+    <p>Premium Automotive Detailing</p>
+    <p>Miami, Florida</p>
+    <p>Portfolio concept designed by LPMwebCreations.</p>
+</footer>
+
+</body>
+</html> 
